@@ -1,0 +1,9 @@
+[project]
+name = "voiceaudit"
+version = "1.0.0"
+description = "Policy and invariant auditor for autonomous voice agents (Yubi Challenge, Problem 4)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
